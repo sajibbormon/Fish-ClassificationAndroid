@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/coordinator" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" tools:context=".MainActivity">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <!-- Tile Grid (2 columns) -->
+            <GridLayout
+                android:id="@+id/gridTiles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:useDefaultMargins="true"
+                android:alignmentMode="alignMargins">
+                <!-- Gallery tile -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardGallery" android:layout_width="0dp" android:layout_height="120dp" android:layout_columnWeight="1" android:layout_margin="4dp" android:elevation="6dp" app:cardCornerRadius="8dp">
+                    <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="8dp">
+                        <ImageView android:src="@drawable/gallary" android:layout_width="48dp" android:layout_height="48dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gallery" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- Camera tile -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardCamera" android:layout_width="0dp" android:layout_height="120dp" android:layout_columnWeight="1" android:layout_margin="4dp" android:elevation="6dp" app:cardCornerRadius="8dp">
+                    <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="8dp">
+                        <ImageView android:src="@drawable/camera" android:layout_width="48dp" android:layout_height="48dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Camera" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- Fish Info tile -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardFishInfo" android:layout_width="0dp" android:layout_height="120dp" android:layout_columnWeight="1" android:layout_margin="4dp" android:elevation="6dp" app:cardCornerRadius="8dp">
+                    <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="8dp">
+                        <ImageView android:src="@drawable/fish" android:layout_width="48dp" android:layout_height="48dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fish Information" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- How to Use tile -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardHowTo" android:layout_width="0dp" android:layout_height="120dp" android:layout_columnWeight="1" android:layout_margin="4dp" android:elevation="6dp" app:cardCornerRadius="8dp">
+                    <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="8dp">
+                        <ImageView android:src="@drawable/howtouse" android:layout_width="48dp" android:layout_height="48dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="How to Use" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- About tile -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardAbout" android:layout_width="0dp" android:layout_height="120dp" android:layout_columnWeight="1" android:layout_margin="4dp" android:elevation="6dp" app:cardCornerRadius="8dp">
+                    <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="8dp">
+                        <ImageView android:src="@drawable/aboutus" android:layout_width="48dp" android:layout_height="48dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="About Us" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </GridLayout>
+            <!-- Selected image area -->
+            <LinearLayout android:id="@+id/selectedArea" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:visibility="gone" android:gravity="center_horizontal">
+                <ImageView android:id="@+id/previewImage" android:layout_width="280dp" android:layout_height="200dp"  android:background="@android:color/darker_gray"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginTop="8dp">
+                    <Button android:id="@+id/btnClassify" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Classify"/>
+                    <Button android:id="@+id/btnRemove" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Remove" android:layout_marginStart="12dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
